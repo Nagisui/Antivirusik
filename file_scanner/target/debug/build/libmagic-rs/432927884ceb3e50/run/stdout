@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=src/builtin_rules.magic
+cargo:rerun-if-changed=build.rs
